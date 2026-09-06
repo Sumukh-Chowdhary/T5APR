@@ -5,12 +5,10 @@ __pycache__/
 .env
 .env.*
 
+wandb/
+logs/
 outputs/
 checkpoints/
 data/
-
-.cache/
-
 generated_assets/
-
-wandb/
+models/
