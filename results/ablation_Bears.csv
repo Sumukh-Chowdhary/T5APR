@@ -1,0 +1,26 @@
+bug_id,config,exact_match_rank,plausible_rank,top1_fix,top5_fix,top10_fix,top100_fix,syntax_valid_rate,latency_sec
+Bears-2,Config A (Base 1-Ckpt),-1,-1,0,0,0,0,0.9394,2.8334
+Bears-3,Config A (Base 1-Ckpt),-1,-1,0,0,0,0,0.9388,1.8754
+Bears-5,Config A (Base 1-Ckpt),-1,-1,0,0,0,0,0.2841,1.2623
+Bears-8,Config A (Base 1-Ckpt),-1,-1,0,0,0,0,0.8673,1.7291
+Bears-9,Config A (Base 1-Ckpt),-1,-1,0,0,0,0,0.2857,1.3724
+Bears-2,Config B (+Slicing),-1,-1,0,0,0,0,0.9394,3.2252
+Bears-3,Config B (+Slicing),-1,-1,0,0,0,0,0.9388,2.1645
+Bears-5,Config B (+Slicing),-1,-1,0,0,0,0,0.2644,1.32
+Bears-8,Config B (+Slicing),-1,-1,0,0,0,0,0.8673,1.3928
+Bears-9,Config B (+Slicing),-1,-1,0,0,0,0,0.2857,0.496
+Bears-2,Config C (+LoRA-DPO),-1,-1,0,0,0,0,0.9596,1.0416
+Bears-3,Config C (+LoRA-DPO),-1,-1,0,0,0,0,0.9592,1.1873
+Bears-5,Config C (+LoRA-DPO),-1,-1,0,0,0,0,0.3059,1.2031
+Bears-8,Config C (+LoRA-DPO),-1,-1,0,0,0,0,0.8687,1.7712
+Bears-9,Config C (+LoRA-DPO),-1,-1,0,0,0,0,0.2727,1.2514
+Bears-2,Config D (Proposed 1-Ckpt),-1,-1,0,0,0,0,0.9596,2.5777
+Bears-3,Config D (Proposed 1-Ckpt),-1,-1,0,0,0,0,0.9592,2.1132
+Bears-5,Config D (Proposed 1-Ckpt),-1,-1,0,0,0,0,0.2759,1.5283
+Bears-8,Config D (Proposed 1-Ckpt),-1,-1,0,0,0,0,0.8687,2.2945
+Bears-9,Config D (Proposed 1-Ckpt),-1,-1,0,0,0,0,0.2727,1.4328
+Bears-2,Config E (5-Ckpt + DPO),-1,-1,0,0,0,0,0.875,10.4997
+Bears-3,Config E (5-Ckpt + DPO),-1,-1,0,0,0,0,0.9414,8.9912
+Bears-5,Config E (5-Ckpt + DPO),-1,-1,0,0,0,0,0.202,5.0703
+Bears-8,Config E (5-Ckpt + DPO),-1,-1,0,0,0,0,0.8487,9.0668
+Bears-9,Config E (5-Ckpt + DPO),-1,-1,0,0,0,0,0.4506,5.8853

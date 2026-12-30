@@ -1,15 +1,3 @@
-"""
-T5APR - CoCoNuT Data Extraction and Preprocessing
-
-Downloads/loads CoCoNuT datasets from Hugging Face, removes comments,
-deduplicates examples, removes unchanged examples, and writes the
-preprocessed data as JSONL.
-
-This implementation is designed for the very large CoCoNuT datasets.
-It intentionally avoids Hugging Face Dataset.map() intermediate caches
-and Pandas conversion.
-"""
-
 from __future__ import annotations
 import hashlib
 import json

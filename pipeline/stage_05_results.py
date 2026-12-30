@@ -64,7 +64,9 @@ class ResultsGenerator:
         """
         Saves one final patch as a JSON file.
         """
-        save_dir = self.output_dir / benchmark / f"plausible_patches_{self.beam_size}" / str(bugid)
+        # main.py passes a benchmark-specific results directory already:
+        # results/<benchmark>. Do not append <benchmark> again.
+        save_dir = self.output_dir / f"plausible_patches_{self.beam_size}" / str(bugid)
         save_dir.mkdir(parents=True, exist_ok=True)
         
         output_path = save_dir / f"{str(patch_index).zfill(3)}.json"

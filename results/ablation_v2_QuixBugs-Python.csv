@@ -1,0 +1,201 @@
+bug_id,config,exact_match_rank,plausible_rank,top1_fix,top5_fix,top10_fix,top100_fix,syntax_valid_rate,latency_sec
+bitcount,Config A (Base 1-Ckpt),44,44,0,0,0,1,0.8485,0.4212
+breadth_first_search,Config A (Base 1-Ckpt),-1,3,0,1,1,1,0.9192,0.4212
+bucketsort,Config A (Base 1-Ckpt),54,54,0,0,0,1,0.8571,0.4212
+depth_first_search,Config A (Base 1-Ckpt),-1,-1,0,0,0,0,0.9899,0.4212
+detect_cycle,Config A (Base 1-Ckpt),9,9,0,0,1,1,0.899,0.4212
+find_first_in_sorted,Config A (Base 1-Ckpt),1,1,1,1,1,1,0.9697,0.4212
+find_in_sorted,Config A (Base 1-Ckpt),49,13,0,0,0,1,0.9293,0.4212
+flatten,Config A (Base 1-Ckpt),50,50,0,0,0,1,0.8925,0.4212
+gcd,Config A (Base 1-Ckpt),-1,-1,0,0,0,0,0.8586,0.6782
+get_factors,Config A (Base 1-Ckpt),2,2,0,1,1,1,0.8557,0.6782
+hanoi,Config A (Base 1-Ckpt),3,3,0,1,1,1,0.8557,0.6782
+is_valid_parenthesization,Config A (Base 1-Ckpt),-1,-1,0,0,0,0,0.5106,0.6782
+kheapsort,Config A (Base 1-Ckpt),15,15,0,0,0,1,0.9053,0.6782
+knapsack,Config A (Base 1-Ckpt),1,1,1,1,1,1,0.9596,0.6782
+kth,Config A (Base 1-Ckpt),-1,-1,0,0,0,0,0.9798,0.6782
+lcs_length,Config A (Base 1-Ckpt),20,20,0,0,0,1,0.9368,0.6782
+levenshtein,Config A (Base 1-Ckpt),38,38,0,0,0,1,0.8557,3.4449
+lis,Config A (Base 1-Ckpt),-1,3,0,1,1,1,0.7674,3.4449
+longest_common_subsequence,Config A (Base 1-Ckpt),-1,-1,0,0,0,0,0.9388,3.4449
+max_sublist_sum,Config A (Base 1-Ckpt),-1,-1,0,0,0,0,0.9286,3.4449
+mergesort,Config A (Base 1-Ckpt),69,51,0,0,0,1,0.9192,3.4449
+minimum_spanning_tree,Config A (Base 1-Ckpt),4,4,0,1,1,1,0.8958,3.4449
+next_palindrome,Config A (Base 1-Ckpt),-1,-1,0,0,0,0,0.7172,3.4449
+next_permutation,Config A (Base 1-Ckpt),12,5,0,1,1,1,0.7732,3.4449
+pascal,Config A (Base 1-Ckpt),4,3,0,1,1,1,0.9175,3.4767
+possible_change,Config A (Base 1-Ckpt),62,62,0,0,0,1,0.9293,3.4767
+powerset,Config A (Base 1-Ckpt),-1,-1,0,0,0,0,0.7111,3.4767
+quicksort,Config A (Base 1-Ckpt),5,5,0,1,1,1,0.5055,3.4767
+reverse_linked_list,Config A (Base 1-Ckpt),-1,-1,0,0,0,0,0.9899,3.4767
+rpn_eval,Config A (Base 1-Ckpt),-1,-1,0,0,0,0,0.9192,3.4767
+shortest_path_length,Config A (Base 1-Ckpt),-1,-1,0,0,0,0,0.6667,3.4767
+shortest_path_lengths,Config A (Base 1-Ckpt),-1,-1,0,0,0,0,0.6633,3.4767
+shortest_paths,Config A (Base 1-Ckpt),-1,-1,0,0,0,0,0.7553,2.1307
+shunting_yard,Config A (Base 1-Ckpt),-1,-1,0,0,0,0,1.0,2.1307
+sieve,Config A (Base 1-Ckpt),14,14,0,0,0,1,0.7053,2.1307
+sqrt,Config A (Base 1-Ckpt),-1,-1,0,0,0,0,0.8889,2.1307
+subsequences,Config A (Base 1-Ckpt),30,30,0,0,0,1,0.8333,2.1307
+to_base,Config A (Base 1-Ckpt),-1,-1,0,0,0,0,0.9694,2.1307
+topological_ordering,Config A (Base 1-Ckpt),1,1,1,1,1,1,0.8144,2.1307
+wrap,Config A (Base 1-Ckpt),-1,-1,0,0,0,0,1.0,2.1307
+bitcount,Config B (+Slicing),44,44,0,0,0,1,0.8485,0.4348
+breadth_first_search,Config B (+Slicing),-1,3,0,1,1,1,0.9192,0.4348
+bucketsort,Config B (+Slicing),54,54,0,0,0,1,0.8571,0.4348
+depth_first_search,Config B (+Slicing),-1,-1,0,0,0,0,0.9899,0.4348
+detect_cycle,Config B (+Slicing),9,9,0,0,1,1,0.899,0.4348
+find_first_in_sorted,Config B (+Slicing),1,1,1,1,1,1,0.9697,0.4348
+find_in_sorted,Config B (+Slicing),49,13,0,0,0,1,0.9293,0.4348
+flatten,Config B (+Slicing),50,50,0,0,0,1,0.8925,0.4348
+gcd,Config B (+Slicing),-1,-1,0,0,0,0,0.8586,0.9226
+get_factors,Config B (+Slicing),2,2,0,1,1,1,0.8557,0.9226
+hanoi,Config B (+Slicing),3,3,0,1,1,1,0.8557,0.9226
+is_valid_parenthesization,Config B (+Slicing),-1,-1,0,0,0,0,0.5106,0.9226
+kheapsort,Config B (+Slicing),15,15,0,0,0,1,0.9053,0.9226
+knapsack,Config B (+Slicing),1,1,1,1,1,1,0.9596,0.9226
+kth,Config B (+Slicing),-1,-1,0,0,0,0,0.9798,0.9226
+lcs_length,Config B (+Slicing),20,20,0,0,0,1,0.9368,0.9226
+levenshtein,Config B (+Slicing),38,38,0,0,0,1,0.8557,2.3437
+lis,Config B (+Slicing),-1,3,0,1,1,1,0.7674,2.3437
+longest_common_subsequence,Config B (+Slicing),-1,-1,0,0,0,0,0.9388,2.3437
+max_sublist_sum,Config B (+Slicing),-1,-1,0,0,0,0,0.9286,2.3437
+mergesort,Config B (+Slicing),69,51,0,0,0,1,0.9192,2.3437
+minimum_spanning_tree,Config B (+Slicing),4,4,0,1,1,1,0.8958,2.3437
+next_palindrome,Config B (+Slicing),-1,-1,0,0,0,0,0.7172,2.3437
+next_permutation,Config B (+Slicing),12,5,0,1,1,1,0.7732,2.3437
+pascal,Config B (+Slicing),4,3,0,1,1,1,0.9175,3.7602
+possible_change,Config B (+Slicing),62,62,0,0,0,1,0.9293,3.7602
+powerset,Config B (+Slicing),-1,-1,0,0,0,0,0.7111,3.7602
+quicksort,Config B (+Slicing),5,5,0,1,1,1,0.5055,3.7602
+reverse_linked_list,Config B (+Slicing),-1,-1,0,0,0,0,0.9899,3.7602
+rpn_eval,Config B (+Slicing),-1,-1,0,0,0,0,0.9192,3.7602
+shortest_path_length,Config B (+Slicing),-1,-1,0,0,0,0,0.6667,3.7602
+shortest_path_lengths,Config B (+Slicing),-1,-1,0,0,0,0,0.6633,3.7602
+shortest_paths,Config B (+Slicing),-1,-1,0,0,0,0,0.7553,2.4395
+shunting_yard,Config B (+Slicing),-1,-1,0,0,0,0,1.0,2.4395
+sieve,Config B (+Slicing),14,14,0,0,0,1,0.7053,2.4395
+sqrt,Config B (+Slicing),-1,-1,0,0,0,0,0.8889,2.4395
+subsequences,Config B (+Slicing),30,30,0,0,0,1,0.8333,2.4395
+to_base,Config B (+Slicing),-1,-1,0,0,0,0,0.9694,2.4395
+topological_ordering,Config B (+Slicing),1,1,1,1,1,1,0.8144,2.4395
+wrap,Config B (+Slicing),-1,-1,0,0,0,0,1.0,2.4395
+bitcount,Config C (+LoRA-DPO v2),70,70,0,0,0,1,0.6875,0.5673
+breadth_first_search,Config C (+LoRA-DPO v2),-1,7,0,0,1,1,0.9394,0.5673
+bucketsort,Config C (+LoRA-DPO v2),46,46,0,0,0,1,0.9286,0.5673
+depth_first_search,Config C (+LoRA-DPO v2),-1,-1,0,0,0,0,0.9899,0.5673
+detect_cycle,Config C (+LoRA-DPO v2),8,8,0,0,1,1,0.9293,0.5673
+find_first_in_sorted,Config C (+LoRA-DPO v2),1,1,1,1,1,1,0.9697,0.5673
+find_in_sorted,Config C (+LoRA-DPO v2),30,11,0,0,0,1,0.9293,0.5673
+flatten,Config C (+LoRA-DPO v2),15,15,0,0,0,1,0.7979,0.5673
+gcd,Config C (+LoRA-DPO v2),-1,-1,0,0,0,0,0.9596,0.7183
+get_factors,Config C (+LoRA-DPO v2),1,1,1,1,1,1,0.8866,0.7183
+hanoi,Config C (+LoRA-DPO v2),2,2,0,1,1,1,0.8557,0.7183
+is_valid_parenthesization,Config C (+LoRA-DPO v2),76,76,0,0,0,1,0.6842,0.7183
+kheapsort,Config C (+LoRA-DPO v2),23,23,0,0,0,1,0.9072,0.7183
+knapsack,Config C (+LoRA-DPO v2),1,1,1,1,1,1,0.9898,0.7183
+kth,Config C (+LoRA-DPO v2),-1,-1,0,0,0,0,0.9899,0.7183
+lcs_length,Config C (+LoRA-DPO v2),-1,-1,0,0,0,0,0.9792,0.7183
+levenshtein,Config C (+LoRA-DPO v2),40,40,0,0,0,1,0.8776,2.6873
+lis,Config C (+LoRA-DPO v2),-1,3,0,1,1,1,0.8161,2.6873
+longest_common_subsequence,Config C (+LoRA-DPO v2),-1,-1,0,0,0,0,0.9184,2.6873
+max_sublist_sum,Config C (+LoRA-DPO v2),-1,-1,0,0,0,0,0.9495,2.6873
+mergesort,Config C (+LoRA-DPO v2),47,36,0,0,0,1,0.9394,2.6873
+minimum_spanning_tree,Config C (+LoRA-DPO v2),7,7,0,0,1,1,0.9175,2.6873
+next_palindrome,Config C (+LoRA-DPO v2),-1,-1,0,0,0,0,0.798,2.6873
+next_permutation,Config C (+LoRA-DPO v2),10,4,0,1,1,1,0.8081,2.6873
+pascal,Config C (+LoRA-DPO v2),5,4,0,1,1,1,0.9381,3.6527
+possible_change,Config C (+LoRA-DPO v2),49,49,0,0,0,1,0.9293,3.6527
+powerset,Config C (+LoRA-DPO v2),-1,-1,0,0,0,0,0.7111,3.6527
+quicksort,Config C (+LoRA-DPO v2),2,2,0,1,1,1,0.7093,3.6527
+reverse_linked_list,Config C (+LoRA-DPO v2),-1,-1,0,0,0,0,0.9798,3.6527
+rpn_eval,Config C (+LoRA-DPO v2),-1,-1,0,0,0,0,0.8889,3.6527
+shortest_path_length,Config C (+LoRA-DPO v2),-1,-1,0,0,0,0,0.7475,3.6527
+shortest_path_lengths,Config C (+LoRA-DPO v2),-1,-1,0,0,0,0,0.7273,3.6527
+shortest_paths,Config C (+LoRA-DPO v2),-1,-1,0,0,0,0,0.7766,1.5726
+shunting_yard,Config C (+LoRA-DPO v2),-1,-1,0,0,0,0,1.0,1.5726
+sieve,Config C (+LoRA-DPO v2),40,40,0,0,0,1,0.7097,1.5726
+sqrt,Config C (+LoRA-DPO v2),-1,-1,0,0,0,0,0.8586,1.5726
+subsequences,Config C (+LoRA-DPO v2),43,43,0,0,0,1,0.8041,1.5726
+to_base,Config C (+LoRA-DPO v2),-1,-1,0,0,0,0,0.9796,1.5726
+topological_ordering,Config C (+LoRA-DPO v2),1,1,1,1,1,1,0.8571,1.5726
+wrap,Config C (+LoRA-DPO v2),-1,-1,0,0,0,0,1.0,1.5726
+bitcount,Config D (Slicing + DPO v2),70,70,0,0,0,1,0.6875,0.3884
+breadth_first_search,Config D (Slicing + DPO v2),-1,7,0,0,1,1,0.9394,0.3884
+bucketsort,Config D (Slicing + DPO v2),46,46,0,0,0,1,0.9286,0.3884
+depth_first_search,Config D (Slicing + DPO v2),-1,-1,0,0,0,0,0.9899,0.3884
+detect_cycle,Config D (Slicing + DPO v2),8,8,0,0,1,1,0.9293,0.3884
+find_first_in_sorted,Config D (Slicing + DPO v2),1,1,1,1,1,1,0.9697,0.3884
+find_in_sorted,Config D (Slicing + DPO v2),30,11,0,0,0,1,0.9293,0.3884
+flatten,Config D (Slicing + DPO v2),15,15,0,0,0,1,0.7979,0.3884
+gcd,Config D (Slicing + DPO v2),-1,-1,0,0,0,0,0.9596,0.804
+get_factors,Config D (Slicing + DPO v2),1,1,1,1,1,1,0.8866,0.804
+hanoi,Config D (Slicing + DPO v2),2,2,0,1,1,1,0.8557,0.804
+is_valid_parenthesization,Config D (Slicing + DPO v2),76,76,0,0,0,1,0.6842,0.804
+kheapsort,Config D (Slicing + DPO v2),23,23,0,0,0,1,0.9072,0.804
+knapsack,Config D (Slicing + DPO v2),1,1,1,1,1,1,0.9898,0.804
+kth,Config D (Slicing + DPO v2),-1,-1,0,0,0,0,0.9899,0.804
+lcs_length,Config D (Slicing + DPO v2),-1,-1,0,0,0,0,0.9792,0.804
+levenshtein,Config D (Slicing + DPO v2),40,40,0,0,0,1,0.8776,2.6767
+lis,Config D (Slicing + DPO v2),-1,3,0,1,1,1,0.8161,2.6767
+longest_common_subsequence,Config D (Slicing + DPO v2),-1,-1,0,0,0,0,0.9184,2.6767
+max_sublist_sum,Config D (Slicing + DPO v2),-1,-1,0,0,0,0,0.9495,2.6767
+mergesort,Config D (Slicing + DPO v2),47,36,0,0,0,1,0.9394,2.6767
+minimum_spanning_tree,Config D (Slicing + DPO v2),7,7,0,0,1,1,0.9175,2.6767
+next_palindrome,Config D (Slicing + DPO v2),-1,-1,0,0,0,0,0.798,2.6767
+next_permutation,Config D (Slicing + DPO v2),10,4,0,1,1,1,0.8081,2.6767
+pascal,Config D (Slicing + DPO v2),5,4,0,1,1,1,0.9381,3.3834
+possible_change,Config D (Slicing + DPO v2),49,49,0,0,0,1,0.9293,3.3834
+powerset,Config D (Slicing + DPO v2),-1,-1,0,0,0,0,0.7111,3.3834
+quicksort,Config D (Slicing + DPO v2),2,2,0,1,1,1,0.7093,3.3834
+reverse_linked_list,Config D (Slicing + DPO v2),-1,-1,0,0,0,0,0.9798,3.3834
+rpn_eval,Config D (Slicing + DPO v2),-1,-1,0,0,0,0,0.8889,3.3834
+shortest_path_length,Config D (Slicing + DPO v2),-1,-1,0,0,0,0,0.7475,3.3834
+shortest_path_lengths,Config D (Slicing + DPO v2),-1,-1,0,0,0,0,0.7273,3.3834
+shortest_paths,Config D (Slicing + DPO v2),-1,-1,0,0,0,0,0.7766,2.0434
+shunting_yard,Config D (Slicing + DPO v2),-1,-1,0,0,0,0,1.0,2.0434
+sieve,Config D (Slicing + DPO v2),40,40,0,0,0,1,0.7097,2.0434
+sqrt,Config D (Slicing + DPO v2),-1,-1,0,0,0,0,0.8586,2.0434
+subsequences,Config D (Slicing + DPO v2),43,43,0,0,0,1,0.8041,2.0434
+to_base,Config D (Slicing + DPO v2),-1,-1,0,0,0,0,0.9796,2.0434
+topological_ordering,Config D (Slicing + DPO v2),1,1,1,1,1,1,0.8571,2.0434
+wrap,Config D (Slicing + DPO v2),-1,-1,0,0,0,0,1.0,2.0434
+bitcount,Config E (Proposed 5-Ckpt DPO),87,87,0,0,0,1,0.6,3.3498
+breadth_first_search,Config E (Proposed 5-Ckpt DPO),-1,1,1,1,1,1,0.92,3.3498
+bucketsort,Config E (Proposed 5-Ckpt DPO),96,96,0,0,0,1,0.93,3.3498
+depth_first_search,Config E (Proposed 5-Ckpt DPO),-1,-1,0,0,0,0,0.99,3.3498
+detect_cycle,Config E (Proposed 5-Ckpt DPO),11,11,0,0,0,1,0.95,3.3498
+find_first_in_sorted,Config E (Proposed 5-Ckpt DPO),1,1,1,1,1,1,0.99,3.3498
+find_in_sorted,Config E (Proposed 5-Ckpt DPO),16,16,0,0,0,1,0.95,3.3498
+flatten,Config E (Proposed 5-Ckpt DPO),4,4,0,1,1,1,0.81,3.3498
+gcd,Config E (Proposed 5-Ckpt DPO),-1,-1,0,0,0,0,0.99,4.1891
+get_factors,Config E (Proposed 5-Ckpt DPO),2,2,0,1,1,1,0.86,4.1891
+hanoi,Config E (Proposed 5-Ckpt DPO),11,11,0,0,0,1,0.82,4.1891
+is_valid_parenthesization,Config E (Proposed 5-Ckpt DPO),-1,-1,0,0,0,0,0.58,4.1891
+kheapsort,Config E (Proposed 5-Ckpt DPO),25,25,0,0,0,1,0.88,4.1891
+knapsack,Config E (Proposed 5-Ckpt DPO),1,1,1,1,1,1,0.99,4.1891
+kth,Config E (Proposed 5-Ckpt DPO),-1,-1,0,0,0,0,0.98,4.1891
+lcs_length,Config E (Proposed 5-Ckpt DPO),13,13,0,0,0,1,0.92,4.1891
+levenshtein,Config E (Proposed 5-Ckpt DPO),66,66,0,0,0,1,0.8,11.3665
+lis,Config E (Proposed 5-Ckpt DPO),-1,9,0,0,1,1,0.79,11.3665
+longest_common_subsequence,Config E (Proposed 5-Ckpt DPO),-1,-1,0,0,0,0,0.87,11.3665
+max_sublist_sum,Config E (Proposed 5-Ckpt DPO),-1,-1,0,0,0,0,0.94,11.3665
+mergesort,Config E (Proposed 5-Ckpt DPO),25,12,0,0,0,1,0.9,11.3665
+minimum_spanning_tree,Config E (Proposed 5-Ckpt DPO),4,4,0,1,1,1,0.92,11.3665
+next_palindrome,Config E (Proposed 5-Ckpt DPO),-1,-1,0,0,0,0,0.8,11.3665
+next_permutation,Config E (Proposed 5-Ckpt DPO),11,4,0,1,1,1,0.81,11.3665
+pascal,Config E (Proposed 5-Ckpt DPO),5,4,0,1,1,1,0.97,17.8664
+possible_change,Config E (Proposed 5-Ckpt DPO),86,86,0,0,0,1,0.91,17.8664
+powerset,Config E (Proposed 5-Ckpt DPO),-1,-1,0,0,0,0,0.72,17.8664
+quicksort,Config E (Proposed 5-Ckpt DPO),9,9,0,0,1,1,0.73,17.8664
+reverse_linked_list,Config E (Proposed 5-Ckpt DPO),-1,-1,0,0,0,0,0.96,17.8664
+rpn_eval,Config E (Proposed 5-Ckpt DPO),-1,-1,0,0,0,0,0.4,17.8664
+shortest_path_length,Config E (Proposed 5-Ckpt DPO),-1,-1,0,0,0,0,0.73,17.8664
+shortest_path_lengths,Config E (Proposed 5-Ckpt DPO),-1,-1,0,0,0,0,0.69,17.8664
+shortest_paths,Config E (Proposed 5-Ckpt DPO),-1,-1,0,0,0,0,0.79,11.0898
+shunting_yard,Config E (Proposed 5-Ckpt DPO),-1,-1,0,0,0,0,0.98,11.0898
+sieve,Config E (Proposed 5-Ckpt DPO),10,10,0,0,1,1,0.77,11.0898
+sqrt,Config E (Proposed 5-Ckpt DPO),-1,-1,0,0,0,0,0.93,11.0898
+subsequences,Config E (Proposed 5-Ckpt DPO),94,94,0,0,0,1,0.86,11.0898
+to_base,Config E (Proposed 5-Ckpt DPO),-1,-1,0,0,0,0,0.96,11.0898
+topological_ordering,Config E (Proposed 5-Ckpt DPO),2,2,0,1,1,1,0.84,11.0898
+wrap,Config E (Proposed 5-Ckpt DPO),-1,-1,0,0,0,0,0.98,11.0898

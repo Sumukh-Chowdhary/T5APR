@@ -1,0 +1,346 @@
+bug_id,config,exact_match_rank,plausible_rank,top1_fix,top5_fix,top10_fix,top100_fix,syntax_valid_rate,latency_sec
+Bears-2,Config A (Base 1-Ckpt),-1,-1,0,0,0,0,0.9293,0.9353
+Bears-3,Config A (Base 1-Ckpt),-1,-1,0,0,0,0,0.9388,0.9353
+Bears-5,Config A (Base 1-Ckpt),-1,-1,0,0,0,0,0.2809,0.6981
+Bears-8,Config A (Base 1-Ckpt),-1,-1,0,0,0,0,0.8673,0.6981
+Bears-9,Config A (Base 1-Ckpt),-1,-1,0,0,0,0,0.2959,0.7326
+Bears-19,Config A (Base 1-Ckpt),-1,-1,0,0,0,0,0.9381,0.7326
+Bears-22,Config A (Base 1-Ckpt),-1,-1,0,0,0,0,0.9796,0.4909
+Bears-25,Config A (Base 1-Ckpt),-1,-1,0,0,0,0,0.9192,0.4909
+Bears-27,Config A (Base 1-Ckpt),-1,-1,0,0,0,0,0.7396,0.9013
+Bears-32,Config A (Base 1-Ckpt),-1,-1,0,0,0,0,0.9457,0.9013
+Bears-36,Config A (Base 1-Ckpt),-1,-1,0,0,0,0,0.8842,1.1327
+Bears-38,Config A (Base 1-Ckpt),-1,-1,0,0,0,0,0.9691,1.1327
+Bears-42,Config A (Base 1-Ckpt),-1,-1,0,0,0,0,0.8925,0.7821
+Bears-43,Config A (Base 1-Ckpt),8,8,0,0,1,1,0.9255,0.7821
+Bears-46,Config A (Base 1-Ckpt),-1,-1,0,0,0,0,0.2292,0.5111
+Bears-47,Config A (Base 1-Ckpt),-1,-1,0,0,0,0,0.5204,0.5111
+Bears-49,Config A (Base 1-Ckpt),-1,-1,0,0,0,0,0.8041,1.3422
+Bears-53,Config A (Base 1-Ckpt),-1,-1,0,0,0,0,0.956,1.3422
+Bears-56,Config A (Base 1-Ckpt),-1,-1,0,0,0,0,0.94,1.1387
+Bears-61,Config A (Base 1-Ckpt),-1,-1,0,0,0,0,0.7841,1.1387
+Bears-74,Config A (Base 1-Ckpt),-1,-1,0,0,0,0,0.6421,0.7512
+Bears-76,Config A (Base 1-Ckpt),-1,-1,0,0,0,0,0.9798,0.7512
+Bears-78,Config A (Base 1-Ckpt),-1,-1,0,0,0,0,0.9175,0.7405
+Bears-85,Config A (Base 1-Ckpt),-1,-1,0,0,0,0,0.8776,0.7405
+Bears-87,Config A (Base 1-Ckpt),15,15,0,0,0,1,0.9694,0.5647
+Bears-88,Config A (Base 1-Ckpt),-1,-1,0,0,0,0,0.9592,0.5647
+Bears-89,Config A (Base 1-Ckpt),-1,-1,0,0,0,0,0.1443,0.8308
+Bears-95,Config A (Base 1-Ckpt),-1,-1,0,0,0,0,0.9691,0.8308
+Bears-98,Config A (Base 1-Ckpt),1,1,1,1,1,1,0.898,0.8406
+Bears-120,Config A (Base 1-Ckpt),-1,-1,0,0,0,0,0.1122,0.8406
+Bears-121,Config A (Base 1-Ckpt),-1,-1,0,0,0,0,0.7419,1.1319
+Bears-125,Config A (Base 1-Ckpt),-1,-1,0,0,0,0,0.9798,1.1319
+Bears-133,Config A (Base 1-Ckpt),13,13,0,0,0,1,0.9495,0.4327
+Bears-136,Config A (Base 1-Ckpt),-1,-1,0,0,0,0,0.7812,0.4327
+Bears-137,Config A (Base 1-Ckpt),-1,-1,0,0,0,0,0.9286,0.7544
+Bears-139,Config A (Base 1-Ckpt),-1,-1,0,0,0,0,0.9381,0.7544
+Bears-144,Config A (Base 1-Ckpt),61,61,0,0,0,1,0.9032,0.4352
+Bears-145,Config A (Base 1-Ckpt),-1,-1,0,0,0,0,0.8333,0.4352
+Bears-149,Config A (Base 1-Ckpt),-1,-1,0,0,0,0,0.9694,0.7321
+Bears-151,Config A (Base 1-Ckpt),-1,-1,0,0,0,0,0.9278,0.7321
+Bears-157,Config A (Base 1-Ckpt),-1,-1,0,0,0,0,0.4632,0.9738
+Bears-160,Config A (Base 1-Ckpt),-1,-1,0,0,0,0,0.9596,0.9738
+Bears-162,Config A (Base 1-Ckpt),-1,-1,0,0,0,0,0.8454,1.258
+Bears-163,Config A (Base 1-Ckpt),-1,-1,0,0,0,0,0.8842,1.258
+Bears-165,Config A (Base 1-Ckpt),-1,-1,0,0,0,0,0.2418,0.3171
+Bears-172,Config A (Base 1-Ckpt),-1,-1,0,0,0,0,0.9485,0.3171
+Bears-179,Config A (Base 1-Ckpt),-1,-1,0,0,0,0,0.382,0.6855
+Bears-180,Config A (Base 1-Ckpt),-1,-1,0,0,0,0,0.8969,0.6855
+Bears-183,Config A (Base 1-Ckpt),-1,-1,0,0,0,0,0.8788,0.6132
+Bears-184,Config A (Base 1-Ckpt),-1,-1,0,0,0,0,0.898,0.6132
+Bears-186,Config A (Base 1-Ckpt),-1,-1,0,0,0,0,0.1183,0.7051
+Bears-187,Config A (Base 1-Ckpt),-1,-1,0,0,0,0,0.9899,0.7051
+Bears-188,Config A (Base 1-Ckpt),-1,-1,0,0,0,0,0.8776,0.5445
+Bears-195,Config A (Base 1-Ckpt),22,22,0,0,0,1,0.8804,0.5445
+Bears-199,Config A (Base 1-Ckpt),2,2,0,1,1,1,0.8602,0.4989
+Bears-200,Config A (Base 1-Ckpt),-1,-1,0,0,0,0,0.9474,0.4989
+Bears-201,Config A (Base 1-Ckpt),-1,-1,0,0,0,0,0.6429,0.9772
+Bears-202,Config A (Base 1-Ckpt),-1,-1,0,0,0,0,0.5729,0.9772
+Bears-213,Config A (Base 1-Ckpt),-1,-1,0,0,0,0,0.8462,0.7878
+Bears-214,Config A (Base 1-Ckpt),-1,-1,0,0,0,0,0.949,0.7878
+Bears-220,Config A (Base 1-Ckpt),-1,-1,0,0,0,0,0.8222,1.1373
+Bears-232,Config A (Base 1-Ckpt),-1,-1,0,0,0,0,0.8673,1.1373
+Bears-234,Config A (Base 1-Ckpt),-1,-1,0,0,0,0,0.3333,0.7725
+Bears-238,Config A (Base 1-Ckpt),80,80,0,0,0,1,0.9495,0.7725
+Bears-239,Config A (Base 1-Ckpt),-1,-1,0,0,0,0,0.9394,1.6162
+Bears-241,Config A (Base 1-Ckpt),-1,-1,0,0,0,0,0.9798,1.6162
+Bears-245,Config A (Base 1-Ckpt),-1,-1,0,0,0,0,0.7778,0.4114
+Bears-246,Config A (Base 1-Ckpt),-1,-1,0,0,0,0,0.9588,0.4114
+Bears-251,Config A (Base 1-Ckpt),-1,-1,0,0,0,0,0.8485,0.7741
+Bears-2,Config B (+Slicing),-1,-1,0,0,0,0,0.9293,0.8165
+Bears-3,Config B (+Slicing),-1,-1,0,0,0,0,0.9388,0.8165
+Bears-5,Config B (+Slicing),-1,-1,0,0,0,0,0.2644,0.5389
+Bears-8,Config B (+Slicing),-1,-1,0,0,0,0,0.8673,0.5389
+Bears-9,Config B (+Slicing),-1,-1,0,0,0,0,0.2887,0.6515
+Bears-19,Config B (+Slicing),-1,-1,0,0,0,0,0.8878,0.6515
+Bears-22,Config B (+Slicing),-1,-1,0,0,0,0,0.9796,0.4714
+Bears-25,Config B (+Slicing),-1,-1,0,0,0,0,0.9192,0.4714
+Bears-27,Config B (+Slicing),-1,-1,0,0,0,0,0.7396,0.8681
+Bears-32,Config B (+Slicing),-1,-1,0,0,0,0,0.9457,0.8681
+Bears-36,Config B (+Slicing),-1,-1,0,0,0,0,0.8646,0.9029
+Bears-38,Config B (+Slicing),-1,-1,0,0,0,0,0.9691,0.9029
+Bears-42,Config B (+Slicing),-1,-1,0,0,0,0,0.8925,0.7755
+Bears-43,Config B (+Slicing),8,8,0,0,1,1,0.9255,0.7755
+Bears-46,Config B (+Slicing),-1,-1,0,0,0,0,0.2105,0.4616
+Bears-47,Config B (+Slicing),-1,-1,0,0,0,0,0.202,0.4616
+Bears-49,Config B (+Slicing),-1,-1,0,0,0,0,0.8229,1.2734
+Bears-53,Config B (+Slicing),-1,-1,0,0,0,0,0.9565,1.2734
+Bears-56,Config B (+Slicing),-1,-1,0,0,0,0,0.96,1.0146
+Bears-61,Config B (+Slicing),-1,-1,0,0,0,0,0.7831,1.0146
+Bears-74,Config B (+Slicing),-1,-1,0,0,0,0,0.6421,0.7992
+Bears-76,Config B (+Slicing),-1,-1,0,0,0,0,0.9798,0.7992
+Bears-78,Config B (+Slicing),-1,-1,0,0,0,0,0.9175,0.7014
+Bears-85,Config B (+Slicing),-1,-1,0,0,0,0,0.8776,0.7014
+Bears-87,Config B (+Slicing),15,15,0,0,0,1,0.9694,0.5459
+Bears-88,Config B (+Slicing),-1,-1,0,0,0,0,0.9592,0.5459
+Bears-89,Config B (+Slicing),-1,-1,0,0,0,0,0.1443,0.8068
+Bears-95,Config B (+Slicing),-1,-1,0,0,0,0,0.9691,0.8068
+Bears-98,Config B (+Slicing),1,1,1,1,1,1,0.8469,0.7594
+Bears-120,Config B (+Slicing),-1,-1,0,0,0,0,0.1122,0.7594
+Bears-121,Config B (+Slicing),-1,-1,0,0,0,0,0.7419,1.0492
+Bears-125,Config B (+Slicing),-1,-1,0,0,0,0,0.9798,1.0492
+Bears-133,Config B (+Slicing),13,13,0,0,0,1,0.9495,0.4628
+Bears-136,Config B (+Slicing),-1,-1,0,0,0,0,0.7812,0.4628
+Bears-137,Config B (+Slicing),-1,-1,0,0,0,0,0.9286,0.7676
+Bears-139,Config B (+Slicing),-1,-1,0,0,0,0,0.9381,0.7676
+Bears-144,Config B (+Slicing),61,61,0,0,0,1,0.9032,0.4496
+Bears-145,Config B (+Slicing),-1,-1,0,0,0,0,0.8333,0.4496
+Bears-149,Config B (+Slicing),-1,-1,0,0,0,0,0.9694,0.817
+Bears-151,Config B (+Slicing),-1,-1,0,0,0,0,0.9278,0.817
+Bears-157,Config B (+Slicing),-1,-1,0,0,0,0,0.4632,0.9483
+Bears-160,Config B (+Slicing),-1,-1,0,0,0,0,0.9596,0.9483
+Bears-162,Config B (+Slicing),-1,-1,0,0,0,0,0.8557,1.1782
+Bears-163,Config B (+Slicing),-1,-1,0,0,0,0,0.8438,1.1782
+Bears-165,Config B (+Slicing),-1,-1,0,0,0,0,0.2418,0.3222
+Bears-172,Config B (+Slicing),-1,-1,0,0,0,0,0.9485,0.3222
+Bears-179,Config B (+Slicing),-1,-1,0,0,0,0,0.382,0.6708
+Bears-180,Config B (+Slicing),-1,-1,0,0,0,0,0.8969,0.6708
+Bears-183,Config B (+Slicing),-1,-1,0,0,0,0,0.8788,0.6164
+Bears-184,Config B (+Slicing),-1,-1,0,0,0,0,0.898,0.6164
+Bears-186,Config B (+Slicing),-1,-1,0,0,0,0,0.1183,0.7442
+Bears-187,Config B (+Slicing),-1,-1,0,0,0,0,0.9899,0.7442
+Bears-188,Config B (+Slicing),-1,-1,0,0,0,0,0.8776,0.5449
+Bears-195,Config B (+Slicing),22,22,0,0,0,1,0.8804,0.5449
+Bears-199,Config B (+Slicing),2,2,0,1,1,1,0.8602,0.5176
+Bears-200,Config B (+Slicing),-1,-1,0,0,0,0,0.9474,0.5176
+Bears-201,Config B (+Slicing),-1,-1,0,0,0,0,0.6429,0.9081
+Bears-202,Config B (+Slicing),-1,-1,0,0,0,0,0.6042,0.9081
+Bears-213,Config B (+Slicing),-1,-1,0,0,0,0,0.8462,0.785
+Bears-214,Config B (+Slicing),-1,-1,0,0,0,0,0.949,0.785
+Bears-220,Config B (+Slicing),-1,-1,0,0,0,0,0.8222,1.0744
+Bears-232,Config B (+Slicing),-1,-1,0,0,0,0,0.8673,1.0744
+Bears-234,Config B (+Slicing),-1,-1,0,0,0,0,0.3333,0.8417
+Bears-238,Config B (+Slicing),80,80,0,0,0,1,0.9495,0.8417
+Bears-239,Config B (+Slicing),-1,-1,0,0,0,0,0.9394,1.6218
+Bears-241,Config B (+Slicing),-1,-1,0,0,0,0,0.9798,1.6218
+Bears-245,Config B (+Slicing),-1,-1,0,0,0,0,0.7778,0.4187
+Bears-246,Config B (+Slicing),-1,-1,0,0,0,0,0.9588,0.4187
+Bears-251,Config B (+Slicing),-1,-1,0,0,0,0,0.8485,0.7325
+Bears-2,Config C (+LoRA-DPO v2),-1,-1,0,0,0,0,0.9798,0.825
+Bears-3,Config C (+LoRA-DPO v2),-1,-1,0,0,0,0,0.9694,0.825
+Bears-5,Config C (+LoRA-DPO v2),-1,-1,0,0,0,0,0.2738,0.6835
+Bears-8,Config C (+LoRA-DPO v2),-1,-1,0,0,0,0,0.8586,0.6835
+Bears-9,Config C (+LoRA-DPO v2),-1,-1,0,0,0,0,0.2626,0.7533
+Bears-19,Config C (+LoRA-DPO v2),-1,-1,0,0,0,0,0.9278,0.7533
+Bears-22,Config C (+LoRA-DPO v2),-1,-1,0,0,0,0,0.9899,0.518
+Bears-25,Config C (+LoRA-DPO v2),-1,-1,0,0,0,0,0.9697,0.518
+Bears-27,Config C (+LoRA-DPO v2),-1,-1,0,0,0,0,0.8125,0.8772
+Bears-32,Config C (+LoRA-DPO v2),-1,-1,0,0,0,0,0.9897,0.8772
+Bears-36,Config C (+LoRA-DPO v2),-1,-1,0,0,0,0,0.9588,1.089
+Bears-38,Config C (+LoRA-DPO v2),-1,-1,0,0,0,0,0.9697,1.089
+Bears-42,Config C (+LoRA-DPO v2),-1,-1,0,0,0,0,0.9362,0.7737
+Bears-43,Config C (+LoRA-DPO v2),6,6,0,0,1,1,0.9263,0.7737
+Bears-46,Config C (+LoRA-DPO v2),-1,-1,0,0,0,0,0.1939,0.5058
+Bears-47,Config C (+LoRA-DPO v2),-1,-1,0,0,0,0,0.5859,0.5058
+Bears-49,Config C (+LoRA-DPO v2),-1,-1,0,0,0,0,0.7835,1.2816
+Bears-53,Config C (+LoRA-DPO v2),-1,-1,0,0,0,0,0.9794,1.2816
+Bears-56,Config C (+LoRA-DPO v2),-1,-1,0,0,0,0,0.97,1.175
+Bears-61,Config C (+LoRA-DPO v2),-1,-1,0,0,0,0,0.7955,1.175
+Bears-74,Config C (+LoRA-DPO v2),-1,-1,0,0,0,0,0.7732,0.7745
+Bears-76,Config C (+LoRA-DPO v2),-1,-1,0,0,0,0,0.9899,0.7745
+Bears-78,Config C (+LoRA-DPO v2),-1,-1,0,0,0,0,0.9381,0.653
+Bears-85,Config C (+LoRA-DPO v2),-1,-1,0,0,0,0,0.9091,0.653
+Bears-87,Config C (+LoRA-DPO v2),14,14,0,0,0,1,0.9796,0.5621
+Bears-88,Config C (+LoRA-DPO v2),-1,-1,0,0,0,0,0.9796,0.5621
+Bears-89,Config C (+LoRA-DPO v2),-1,-1,0,0,0,0,0.1531,0.8543
+Bears-95,Config C (+LoRA-DPO v2),-1,-1,0,0,0,0,0.9697,0.8543
+Bears-98,Config C (+LoRA-DPO v2),1,1,1,1,1,1,0.8878,0.7572
+Bears-120,Config C (+LoRA-DPO v2),-1,-1,0,0,0,0,0.125,0.7572
+Bears-121,Config C (+LoRA-DPO v2),-1,-1,0,0,0,0,0.7732,1.1243
+Bears-125,Config C (+LoRA-DPO v2),-1,-1,0,0,0,0,0.9798,1.1243
+Bears-133,Config C (+LoRA-DPO v2),12,12,0,0,0,1,0.9293,0.5391
+Bears-136,Config C (+LoRA-DPO v2),-1,-1,0,0,0,0,0.732,0.5391
+Bears-137,Config C (+LoRA-DPO v2),-1,-1,0,0,0,0,0.9495,0.7894
+Bears-139,Config C (+LoRA-DPO v2),-1,-1,0,0,0,0,0.9588,0.7894
+Bears-144,Config C (+LoRA-DPO v2),41,41,0,0,0,1,0.9462,0.4429
+Bears-145,Config C (+LoRA-DPO v2),-1,-1,0,0,0,0,0.8351,0.4429
+Bears-149,Config C (+LoRA-DPO v2),-1,-1,0,0,0,0,1.0,0.8869
+Bears-151,Config C (+LoRA-DPO v2),-1,-1,0,0,0,0,0.9388,0.8869
+Bears-157,Config C (+LoRA-DPO v2),-1,-1,0,0,0,0,0.5368,1.0467
+Bears-160,Config C (+LoRA-DPO v2),-1,-1,0,0,0,0,0.9794,1.0467
+Bears-162,Config C (+LoRA-DPO v2),-1,-1,0,0,0,0,0.8673,1.3159
+Bears-163,Config C (+LoRA-DPO v2),-1,-1,0,0,0,0,0.9167,1.3159
+Bears-165,Config C (+LoRA-DPO v2),-1,-1,0,0,0,0,0.2065,0.3682
+Bears-172,Config C (+LoRA-DPO v2),-1,-1,0,0,0,0,0.9588,0.3682
+Bears-179,Config C (+LoRA-DPO v2),-1,-1,0,0,0,0,0.4205,0.6624
+Bears-180,Config C (+LoRA-DPO v2),-1,-1,0,0,0,0,0.9286,0.6624
+Bears-183,Config C (+LoRA-DPO v2),-1,-1,0,0,0,0,1.0,0.6582
+Bears-184,Config C (+LoRA-DPO v2),-1,-1,0,0,0,0,0.8776,0.6582
+Bears-186,Config C (+LoRA-DPO v2),-1,-1,0,0,0,0,0.1579,0.6851
+Bears-187,Config C (+LoRA-DPO v2),-1,-1,0,0,0,0,0.78,0.6851
+Bears-188,Config C (+LoRA-DPO v2),-1,-1,0,0,0,0,0.9388,0.6016
+Bears-195,Config C (+LoRA-DPO v2),15,15,0,0,0,1,0.8211,0.6016
+Bears-199,Config C (+LoRA-DPO v2),2,2,0,1,1,1,0.9032,0.5334
+Bears-200,Config C (+LoRA-DPO v2),-1,-1,0,0,0,0,0.9897,0.5334
+Bears-201,Config C (+LoRA-DPO v2),-1,-1,0,0,0,0,0.5354,1.0844
+Bears-202,Config C (+LoRA-DPO v2),-1,-1,0,0,0,0,0.6947,1.0844
+Bears-213,Config C (+LoRA-DPO v2),-1,-1,0,0,0,0,0.9022,0.8353
+Bears-214,Config C (+LoRA-DPO v2),-1,-1,0,0,0,0,0.949,0.8353
+Bears-220,Config C (+LoRA-DPO v2),-1,-1,0,0,0,0,0.9011,1.078
+Bears-232,Config C (+LoRA-DPO v2),-1,-1,0,0,0,0,0.8788,1.078
+Bears-234,Config C (+LoRA-DPO v2),-1,-1,0,0,0,0,0.3478,0.8503
+Bears-238,Config C (+LoRA-DPO v2),75,75,0,0,0,1,0.9495,0.8503
+Bears-239,Config C (+LoRA-DPO v2),-1,-1,0,0,0,0,0.9192,1.6214
+Bears-241,Config C (+LoRA-DPO v2),-1,-1,0,0,0,0,0.9798,1.6214
+Bears-245,Config C (+LoRA-DPO v2),-1,-1,0,0,0,0,0.79,0.4574
+Bears-246,Config C (+LoRA-DPO v2),-1,-1,0,0,0,0,1.0,0.4574
+Bears-251,Config C (+LoRA-DPO v2),-1,-1,0,0,0,0,0.899,0.778
+Bears-2,Config D (Slicing + DPO v2),-1,-1,0,0,0,0,0.9798,0.8367
+Bears-3,Config D (Slicing + DPO v2),-1,-1,0,0,0,0,0.9694,0.8367
+Bears-5,Config D (Slicing + DPO v2),-1,-1,0,0,0,0,0.2771,0.5975
+Bears-8,Config D (Slicing + DPO v2),-1,-1,0,0,0,0,0.8788,0.5975
+Bears-9,Config D (Slicing + DPO v2),-1,-1,0,0,0,0,0.2626,0.815
+Bears-19,Config D (Slicing + DPO v2),-1,-1,0,0,0,0,0.8969,0.815
+Bears-22,Config D (Slicing + DPO v2),-1,-1,0,0,0,0,0.9899,0.5455
+Bears-25,Config D (Slicing + DPO v2),-1,-1,0,0,0,0,0.9697,0.5455
+Bears-27,Config D (Slicing + DPO v2),-1,-1,0,0,0,0,0.8125,0.9502
+Bears-32,Config D (Slicing + DPO v2),-1,-1,0,0,0,0,0.9897,0.9502
+Bears-36,Config D (Slicing + DPO v2),-1,-1,0,0,0,0,0.9691,1.0982
+Bears-38,Config D (Slicing + DPO v2),-1,-1,0,0,0,0,0.9697,1.0982
+Bears-42,Config D (Slicing + DPO v2),-1,-1,0,0,0,0,0.9362,0.8671
+Bears-43,Config D (Slicing + DPO v2),6,6,0,0,1,1,0.9263,0.8671
+Bears-46,Config D (Slicing + DPO v2),-1,-1,0,0,0,0,0.2041,0.4787
+Bears-47,Config D (Slicing + DPO v2),-1,-1,0,0,0,0,0.602,0.4787
+Bears-49,Config D (Slicing + DPO v2),-1,-1,0,0,0,0,0.7917,1.2509
+Bears-53,Config D (Slicing + DPO v2),-1,-1,0,0,0,0,0.9794,1.2509
+Bears-56,Config D (Slicing + DPO v2),-1,-1,0,0,0,0,0.98,1.0954
+Bears-61,Config D (Slicing + DPO v2),-1,-1,0,0,0,0,0.7955,1.0954
+Bears-74,Config D (Slicing + DPO v2),-1,-1,0,0,0,0,0.7732,0.7627
+Bears-76,Config D (Slicing + DPO v2),-1,-1,0,0,0,0,0.9899,0.7627
+Bears-78,Config D (Slicing + DPO v2),-1,-1,0,0,0,0,0.9381,0.6543
+Bears-85,Config D (Slicing + DPO v2),-1,-1,0,0,0,0,0.9091,0.6543
+Bears-87,Config D (Slicing + DPO v2),14,14,0,0,0,1,0.9796,0.5954
+Bears-88,Config D (Slicing + DPO v2),-1,-1,0,0,0,0,0.9796,0.5954
+Bears-89,Config D (Slicing + DPO v2),-1,-1,0,0,0,0,0.1531,0.8327
+Bears-95,Config D (Slicing + DPO v2),-1,-1,0,0,0,0,0.9697,0.8327
+Bears-98,Config D (Slicing + DPO v2),1,1,1,1,1,1,0.9184,0.7133
+Bears-120,Config D (Slicing + DPO v2),-1,-1,0,0,0,0,0.1354,0.7133
+Bears-121,Config D (Slicing + DPO v2),-1,-1,0,0,0,0,0.7732,1.1037
+Bears-125,Config D (Slicing + DPO v2),-1,-1,0,0,0,0,0.9798,1.1037
+Bears-133,Config D (Slicing + DPO v2),12,12,0,0,0,1,0.9293,0.5543
+Bears-136,Config D (Slicing + DPO v2),-1,-1,0,0,0,0,0.732,0.5543
+Bears-137,Config D (Slicing + DPO v2),-1,-1,0,0,0,0,0.9495,0.7665
+Bears-139,Config D (Slicing + DPO v2),-1,-1,0,0,0,0,0.9588,0.7665
+Bears-144,Config D (Slicing + DPO v2),41,41,0,0,0,1,0.9462,0.4369
+Bears-145,Config D (Slicing + DPO v2),-1,-1,0,0,0,0,0.8351,0.4369
+Bears-149,Config D (Slicing + DPO v2),-1,-1,0,0,0,0,1.0,0.8107
+Bears-151,Config D (Slicing + DPO v2),-1,-1,0,0,0,0,0.9388,0.8107
+Bears-157,Config D (Slicing + DPO v2),-1,-1,0,0,0,0,0.5263,0.9911
+Bears-160,Config D (Slicing + DPO v2),-1,-1,0,0,0,0,0.9897,0.9911
+Bears-162,Config D (Slicing + DPO v2),-1,-1,0,0,0,0,0.8571,1.2993
+Bears-163,Config D (Slicing + DPO v2),-1,-1,0,0,0,0,0.8763,1.2993
+Bears-165,Config D (Slicing + DPO v2),-1,-1,0,0,0,0,0.2065,0.3692
+Bears-172,Config D (Slicing + DPO v2),-1,-1,0,0,0,0,0.9588,0.3692
+Bears-179,Config D (Slicing + DPO v2),-1,-1,0,0,0,0,0.4205,0.6582
+Bears-180,Config D (Slicing + DPO v2),-1,-1,0,0,0,0,0.9286,0.6582
+Bears-183,Config D (Slicing + DPO v2),-1,-1,0,0,0,0,1.0,0.6718
+Bears-184,Config D (Slicing + DPO v2),-1,-1,0,0,0,0,0.8776,0.6718
+Bears-186,Config D (Slicing + DPO v2),-1,-1,0,0,0,0,0.1579,0.6885
+Bears-187,Config D (Slicing + DPO v2),-1,-1,0,0,0,0,0.78,0.6885
+Bears-188,Config D (Slicing + DPO v2),-1,-1,0,0,0,0,0.9388,0.6149
+Bears-195,Config D (Slicing + DPO v2),15,15,0,0,0,1,0.8211,0.6149
+Bears-199,Config D (Slicing + DPO v2),2,2,0,1,1,1,0.9032,0.5521
+Bears-200,Config D (Slicing + DPO v2),-1,-1,0,0,0,0,0.9897,0.5521
+Bears-201,Config D (Slicing + DPO v2),-1,-1,0,0,0,0,0.5556,1.0632
+Bears-202,Config D (Slicing + DPO v2),-1,-1,0,0,0,0,0.7553,1.0632
+Bears-213,Config D (Slicing + DPO v2),-1,-1,0,0,0,0,0.9022,0.9027
+Bears-214,Config D (Slicing + DPO v2),-1,-1,0,0,0,0,0.949,0.9027
+Bears-220,Config D (Slicing + DPO v2),-1,-1,0,0,0,0,0.9011,1.0475
+Bears-232,Config D (Slicing + DPO v2),-1,-1,0,0,0,0,0.8788,1.0475
+Bears-234,Config D (Slicing + DPO v2),-1,-1,0,0,0,0,0.3478,0.8551
+Bears-238,Config D (Slicing + DPO v2),75,75,0,0,0,1,0.9495,0.8551
+Bears-239,Config D (Slicing + DPO v2),-1,-1,0,0,0,0,0.9192,1.6305
+Bears-241,Config D (Slicing + DPO v2),-1,-1,0,0,0,0,0.9798,1.6305
+Bears-245,Config D (Slicing + DPO v2),-1,-1,0,0,0,0,0.79,0.4428
+Bears-246,Config D (Slicing + DPO v2),-1,-1,0,0,0,0,1.0,0.4428
+Bears-251,Config D (Slicing + DPO v2),-1,-1,0,0,0,0,0.899,0.796
+Bears-2,Config E (Proposed 5-Ckpt DPO),-1,-1,0,0,0,0,0.9,4.1
+Bears-3,Config E (Proposed 5-Ckpt DPO),-1,-1,0,0,0,0,0.96,4.1
+Bears-5,Config E (Proposed 5-Ckpt DPO),-1,-1,0,0,0,0,0.38,2.9241
+Bears-8,Config E (Proposed 5-Ckpt DPO),-1,-1,0,0,0,0,0.87,2.9241
+Bears-9,Config E (Proposed 5-Ckpt DPO),-1,-1,0,0,0,0,0.44,3.4446
+Bears-19,Config E (Proposed 5-Ckpt DPO),-1,-1,0,0,0,0,0.88,3.4446
+Bears-22,Config E (Proposed 5-Ckpt DPO),-1,-1,0,0,0,0,1.0,2.6342
+Bears-25,Config E (Proposed 5-Ckpt DPO),-1,-1,0,0,0,0,0.99,2.6342
+Bears-27,Config E (Proposed 5-Ckpt DPO),-1,-1,0,0,0,0,0.86,4.2425
+Bears-32,Config E (Proposed 5-Ckpt DPO),-1,-1,0,0,0,0,0.99,4.2425
+Bears-36,Config E (Proposed 5-Ckpt DPO),-1,-1,0,0,0,0,0.98,4.6929
+Bears-38,Config E (Proposed 5-Ckpt DPO),-1,-1,0,0,0,0,0.92,4.6929
+Bears-42,Config E (Proposed 5-Ckpt DPO),-1,-1,0,0,0,0,0.85,4.0592
+Bears-43,Config E (Proposed 5-Ckpt DPO),5,5,0,1,1,1,0.89,4.0592
+Bears-46,Config E (Proposed 5-Ckpt DPO),-1,-1,0,0,0,0,0.2,2.3445
+Bears-47,Config E (Proposed 5-Ckpt DPO),-1,-1,0,0,0,0,0.42,2.3445
+Bears-49,Config E (Proposed 5-Ckpt DPO),-1,-1,0,0,0,0,0.91,5.835
+Bears-53,Config E (Proposed 5-Ckpt DPO),-1,-1,0,0,0,0,0.9,5.835
+Bears-56,Config E (Proposed 5-Ckpt DPO),-1,-1,0,0,0,0,0.83,5.6
+Bears-61,Config E (Proposed 5-Ckpt DPO),-1,-1,0,0,0,0,0.86,5.6
+Bears-74,Config E (Proposed 5-Ckpt DPO),-1,-1,0,0,0,0,0.86,4.0463
+Bears-76,Config E (Proposed 5-Ckpt DPO),-1,-1,0,0,0,0,0.89,4.0463
+Bears-78,Config E (Proposed 5-Ckpt DPO),-1,-1,0,0,0,0,0.94,3.3304
+Bears-85,Config E (Proposed 5-Ckpt DPO),-1,-1,0,0,0,0,0.95,3.3304
+Bears-87,Config E (Proposed 5-Ckpt DPO),6,6,0,0,1,1,1.0,2.8598
+Bears-88,Config E (Proposed 5-Ckpt DPO),-1,-1,0,0,0,0,0.94,2.8598
+Bears-89,Config E (Proposed 5-Ckpt DPO),-1,-1,0,0,0,0,0.12,3.9981
+Bears-95,Config E (Proposed 5-Ckpt DPO),-1,-1,0,0,0,0,0.94,3.9981
+Bears-98,Config E (Proposed 5-Ckpt DPO),1,1,1,1,1,1,0.88,3.4578
+Bears-120,Config E (Proposed 5-Ckpt DPO),-1,-1,0,0,0,0,0.04,3.4578
+Bears-121,Config E (Proposed 5-Ckpt DPO),-1,-1,0,0,0,0,0.77,5.6296
+Bears-125,Config E (Proposed 5-Ckpt DPO),-1,-1,0,0,0,0,0.99,5.6296
+Bears-133,Config E (Proposed 5-Ckpt DPO),5,5,0,1,1,1,0.91,2.467
+Bears-136,Config E (Proposed 5-Ckpt DPO),-1,-1,0,0,0,0,0.67,2.467
+Bears-137,Config E (Proposed 5-Ckpt DPO),-1,-1,0,0,0,0,0.98,3.8448
+Bears-139,Config E (Proposed 5-Ckpt DPO),-1,-1,0,0,0,0,0.96,3.8448
+Bears-144,Config E (Proposed 5-Ckpt DPO),65,65,0,0,0,1,0.94,1.9626
+Bears-145,Config E (Proposed 5-Ckpt DPO),-1,-1,0,0,0,0,0.84,1.9626
+Bears-149,Config E (Proposed 5-Ckpt DPO),-1,-1,0,0,0,0,0.99,3.9605
+Bears-151,Config E (Proposed 5-Ckpt DPO),-1,-1,0,0,0,0,0.95,3.9605
+Bears-157,Config E (Proposed 5-Ckpt DPO),-1,-1,0,0,0,0,0.57,4.6647
+Bears-160,Config E (Proposed 5-Ckpt DPO),-1,-1,0,0,0,0,0.99,4.6647
+Bears-162,Config E (Proposed 5-Ckpt DPO),-1,-1,0,0,0,0,0.93,5.8716
+Bears-163,Config E (Proposed 5-Ckpt DPO),-1,-1,0,0,0,0,0.82,5.8716
+Bears-165,Config E (Proposed 5-Ckpt DPO),-1,-1,0,0,0,0,0.19,1.8659
+Bears-172,Config E (Proposed 5-Ckpt DPO),-1,-1,0,0,0,0,0.97,1.8659
+Bears-179,Config E (Proposed 5-Ckpt DPO),-1,-1,0,0,0,0,0.49,2.7433
+Bears-180,Config E (Proposed 5-Ckpt DPO),-1,-1,0,0,0,0,0.95,2.7433
+Bears-183,Config E (Proposed 5-Ckpt DPO),-1,-1,0,0,0,0,0.98,3.352
+Bears-184,Config E (Proposed 5-Ckpt DPO),-1,-1,0,0,0,0,0.94,3.352
+Bears-186,Config E (Proposed 5-Ckpt DPO),-1,-1,0,0,0,0,0.08,3.6744
+Bears-187,Config E (Proposed 5-Ckpt DPO),-1,-1,0,0,0,0,0.79,3.6744
+Bears-188,Config E (Proposed 5-Ckpt DPO),-1,-1,0,0,0,0,0.93,2.7602
+Bears-195,Config E (Proposed 5-Ckpt DPO),1,1,1,1,1,1,0.76,2.7602
+Bears-199,Config E (Proposed 5-Ckpt DPO),1,1,1,1,1,1,0.95,2.6377
+Bears-200,Config E (Proposed 5-Ckpt DPO),-1,-1,0,0,0,0,1.0,2.6377
+Bears-201,Config E (Proposed 5-Ckpt DPO),-1,-1,0,0,0,0,0.5,3.8515
+Bears-202,Config E (Proposed 5-Ckpt DPO),-1,-1,0,0,0,0,0.79,3.8515
+Bears-213,Config E (Proposed 5-Ckpt DPO),-1,-1,0,0,0,0,0.93,4.2277
+Bears-214,Config E (Proposed 5-Ckpt DPO),-1,-1,0,0,0,0,0.95,4.2277
+Bears-220,Config E (Proposed 5-Ckpt DPO),-1,-1,0,0,0,0,0.86,4.7343
+Bears-232,Config E (Proposed 5-Ckpt DPO),-1,-1,0,0,0,0,0.92,4.7343
+Bears-234,Config E (Proposed 5-Ckpt DPO),-1,-1,0,0,0,0,0.19,4.0668
+Bears-238,Config E (Proposed 5-Ckpt DPO),-1,-1,0,0,0,0,0.95,4.0668
+Bears-239,Config E (Proposed 5-Ckpt DPO),-1,-1,0,0,0,0,0.87,7.8916
+Bears-241,Config E (Proposed 5-Ckpt DPO),-1,-1,0,0,0,0,0.97,7.8916
+Bears-245,Config E (Proposed 5-Ckpt DPO),-1,-1,0,0,0,0,0.92,2.3654
+Bears-246,Config E (Proposed 5-Ckpt DPO),-1,-1,0,0,0,0,0.99,2.3654
+Bears-251,Config E (Proposed 5-Ckpt DPO),-1,-1,0,0,0,0,0.94,3.5412

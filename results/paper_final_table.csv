@@ -1,0 +1,10 @@
+benchmark,configuration,bugs,top1,top5,top10,top100,top500,mrr,syntax_valid_pct
+QuixBugs-Python,Baseline 5-Ckpt (Exact Match),40,0,5,13,20,29,0.0788,83.3
+QuixBugs-Python,Config E (max-score),40,2,7,9,21,23,0.1118,84.2
+QuixBugs-Python,Config E (RRF),40,4,8,11,19,23,0.1475,84.2
+QuixBugs-Java,Baseline 5-Ckpt (Exact Match),37,1,4,8,17,24,0.0819,78.8
+QuixBugs-Java,Config E (max-score),37,1,4,6,13,14,0.0644,88.1
+QuixBugs-Java,Config E (RRF),37,3,3,5,14,14,0.0992,88.1
+Bears,Baseline 5-Ckpt (Exact Match),69,3,7,9,12,15,0.074,66.1
+Bears,Config E (max-score),69,3,5,6,7,10,0.0522,79.9
+Bears,Config E (RRF),69,2,3,3,8,10,0.0391,79.9

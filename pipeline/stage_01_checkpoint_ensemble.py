@@ -1,22 +1,3 @@
-"""
-T5APR - Checkpoint Ensemble
-
-Generates candidate patches from multiple saved CodeT5
-checkpoints using beam search.
-
-This module corresponds to Section 2.7:
-    Checkpoint Ensemble
-
-The ensemble does NOT train multiple models. Instead, it
-loads multiple checkpoints produced during the training of
-the same model and generates candidate patches from each
-checkpoint.
-
-For k checkpoints and t returned sequences per checkpoint:
-
-    Total candidates = k x t
-"""
-
 from __future__ import annotations
 import json
 from collections import ChainMap, defaultdict

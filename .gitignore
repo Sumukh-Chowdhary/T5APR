@@ -1,14 +1,28 @@
+# Virtual environments & caches
 .venv/
+.cache/
 __pycache__/
 *.py[cod]
+*.log
+*.tmp
 
+# Secrets
 .env
 .env.*
 
+# Large datasets, model weights, checkpoints & generated assets
+data/
+models/
+generated_assets/
+checkpoints/
 wandb/
 logs/
 outputs/
-checkpoints/
-data/
-generated_assets/
-models/
+
+# Keep small summary CSVs in results/, ignore large caches & raw benchmark outputs
+results/*
+!results/*.csv
+
+# IDE
+.vscode/
+.idea/
