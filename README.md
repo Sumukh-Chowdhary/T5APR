@@ -42,6 +42,23 @@ We are starting with **100 standalone unseen programs** (`50` Python + `50` Java
 
 *(Structured JSON for all 100 programs is also in [manual_eval/manual_test_suite.json](manual_eval/manual_test_suite.json).)*
 
+### Teammate Setup (First Time Only)
+1. **Clone the repo & extract the shared `models/` folder** into the repo root (`T5APR/models/`), so you have `models/checkpoints/` and `models/lora_dpo_adapters/`.
+2. **Create `.venv` & install dependencies:**
+   ```powershell
+   python -m venv .venv
+   .\.venv\Scripts\pip.exe install -r requirements.txt
+   .\.venv\Scripts\pip.exe install streamlit peft==0.10.0 trl==0.8.6 tree-sitter tree-sitter-python tree-sitter-java
+   ```
+   *(For NVIDIA GPU acceleration: `.\.venv\Scripts\pip.exe install --force-reinstall torch==2.2.0+cu121 --index-url https://download.pytorch.org/whl/cu121`.)*
+3. On your first Stage 2 escalation, `Qwen/Qwen2.5-Coder-1.5B-Instruct` (~3.1 GB) will automatically download and cache from Hugging Face.
+
+### No NVIDIA GPU on Your Laptop? (3 Ways to Test)
+Both Stage 1 and Stage 2 **work automatically on CPU** (no GPU is strictly required):
+1. **Local CPU (Automatic Fallback):** `app.py` and `pipeline/hybrid_cascade.py` automatically fall back to CPU (`torch.float32`, requires ~6–8 GB free RAM). Stage 1 takes ~1–3s; Stage 2 Qwen takes ~20–45s per escalated bug.
+2. **Fastest — Shared GPU Link (Zero Local Setup):** Run `streamlit run app.py` on a teammate's GPU laptop and share a tunnel URL (`cloudflared tunnel --url http://localhost:8501` or `ngrok http 8501`) so everyone tests in their browser at GPU speed.
+3. **Free Cloud GPU (Google Colab T4):** Clone the repo in Google Colab with a free T4 GPU runtime and run the batch test or Streamlit app there.
+
 ### Step-by-Step: How to Launch, Test & Log Results
 1. **Launch the Streamlit UI:**
    ```powershell

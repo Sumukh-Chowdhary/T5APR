@@ -214,12 +214,13 @@ class QwenStage2Repairer:
         )
         device = next(self.model.parameters()).device
         inputs = self.tokenizer([prompt_text], return_tensors="pt").to(device)
+        effective_max_tokens = min(max_new_tokens, 280) if device.type == "cpu" else max_new_tokens
 
         t0 = time.perf_counter()
         with torch.inference_mode():
             outputs = self.model.generate(
                 **inputs,
-                max_new_tokens=max_new_tokens,
+                max_new_tokens=effective_max_tokens,
                 do_sample=False,
             )
         latency = time.perf_counter() - t0
